@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Light, clean capsule-render header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=130&color=0:0f172a,100:1e3a8a&text=Le%20Thanh%20Cuong&fontSize=36&fontColor=f8fafc&desc=Full%20Stack%20Developer%20Intern&descSize=16&descAlignY=72&fontAlignY=42" alt="Le Thanh Cuong — Full Stack Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=130&color=0:0f172a,100:1e3a8a&text=Le%20Thanh%20Cuong&fontSize=36&fontColor=f8fafc&desc=Full%20Stack%20Developer%20&descSize=16&descAlignY=72&fontAlignY=42" alt="Le Thanh Cuong — Full Stack Developer" />
 
 <br />
 
