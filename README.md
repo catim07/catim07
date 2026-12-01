@@ -17,7 +17,7 @@
 
 ### About Me
 
-Full Stack Developer Intern building web applications with **Java (Spring Boot)**, **Next.js/React**, **Node.js**, **PostgreSQL** and **MongoDB**.
+Full Stack Developer building web applications with **Java (Spring Boot)**, **Next.js/React**, **Node.js**, **PostgreSQL** and **MongoDB**.
 
 <br />
 
